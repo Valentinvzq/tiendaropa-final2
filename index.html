@@ -5,19 +5,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Título -->
+  <!-- TÍTULO -->
   <title>Tienda de Ropa</title>
 
-  <!-- Google Fonts -->
+  <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
 
-  <!-- Bootstrap CSS -->
+  <!-- BOOTSTRAP CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- CSS propio -->
+  <!-- CSS PROPIO -->
   <link rel="stylesheet" href="css/tiendaropa.css">
 </head>
 
@@ -25,6 +25,7 @@
 
   <!-- NAVBAR -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+
     <div class="container">
 
       <a class="navbar-brand fw-bold" href="#">
@@ -32,10 +33,13 @@
       </a>
 
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContenido">
+
         <span class="navbar-toggler-icon"></span>
+
       </button>
 
       <div class="collapse navbar-collapse" id="navbarContenido">
+
         <ul class="navbar-nav ms-auto">
 
           <li class="nav-item">
@@ -43,31 +47,35 @@
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#">Nosotros</a>
+            <a class="nav-link" href="#historia">Historia</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#">Productos</a>
+            <a class="nav-link" href="#nosotros">Nosotros</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#">Galería</a>
+            <a class="nav-link" href="#visitanos">Visitanos</a>
           </li>
 
           <li class="nav-item">
-            <a class="nav-link" href="#">Contacto</a>
+            <a class="nav-link" href="#contacto">Contacto</a>
           </li>
 
         </ul>
+
       </div>
 
     </div>
+
   </nav>
 
   <!-- CONTENIDO -->
   <div class="container mt-5 pt-5">
 
-    <h1 class="text-center mt-5">Tienda de Ropa</h1>
+    <h1 class="text-center mt-5">
+      Tienda de Ropa
+    </h1>
 
     <p class="text-center">
       Texto con Open Sans 400.
@@ -78,8 +86,9 @@
     </p>
 
   </div>
+
   <!-- HISTORIA -->
-  <section class="container py-4" id="historia">
+  <section class="container py-4 scroll_section" id="historia">
 
     <div class="row align-items-center">
 
@@ -101,15 +110,30 @@
         </p>
 
       </div>
-  <!-- NOSOTROS -->
-  <section class="container py-5" id="nosotros">
 
-    <h2 class="text-center mb-4">Nosotros</h2>
+      <!-- IMAGEN EXTRA -->
+      <div class="col-lg-2 d-none d-sm-block">
+
+        <img src="img/ropa.jpg" alt="Ropa" class="img-fluid rounded">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NOSOTROS -->
+  <section class="container py-5 scroll_section" id="nosotros">
+
+    <h2 class="text-center mb-4">
+      Nosotros
+    </h2>
 
     <div class="row row-cols-1 row-cols-md-4 g-4">
 
       <!-- CARD 1 -->
       <div class="col">
+
         <div class="card h-100 shadow-sm">
 
           <div class="card-body text-center">
@@ -121,16 +145,82 @@
             </p>
 
           </div>
-        </div>
-      </div>
-  <!-- VISITANOS -->
-  <section class="container py-5" id="visitanos">
 
-    <h2 class="text-center mb-4">Visitanos</h2>
+        </div>
+
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col">
+
+        <div class="card h-100 shadow-sm">
+
+          <div class="card-body text-center">
+
+            <h5 class="card-title">Diseño</h5>
+
+            <p class="card-text">
+              Seguimos las últimas tendencias de moda urbana.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col">
+
+        <div class="card h-100 shadow-sm">
+
+          <div class="card-body text-center">
+
+            <h5 class="card-title">Precios</h5>
+
+            <p class="card-text">
+              Ofrecemos productos accesibles para todos.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="col">
+
+        <div class="card h-100 shadow-sm">
+
+          <div class="card-body text-center">
+
+            <h5 class="card-title">Atención</h5>
+
+            <p class="card-text">
+              Brindamos atención personalizada a cada cliente.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- VISITANOS -->
+  <section class="container py-5 scroll_section" id="visitanos">
+
+    <h2 class="text-center mb-4">
+      Visitanos
+    </h2>
 
     <div class="ratio ratio-16x9">
 
-      <iframe 
+      <iframe
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.698301195475!2d-58.422602!3d-34.599722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb5d3c6c7d4b%3A0x3b3c4f7e5d8a0e4e!2sUTN%20FRBA%20Sede%20Medrano!5e0!3m2!1ses-419!2sar!4v1710000000000!5m2!1ses-419!2sar"
         style="border:0;"
         allowfullscreen=""
@@ -140,10 +230,15 @@
       </iframe>
 
     </div>
-  <!-- CONTACTANOS -->
-  <section class="container py-5" id="contacto">
 
-    <h2 class="text-center mb-4">Contáctanos</h2>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="container py-5 scroll_section" id="contacto">
+
+    <h2 class="text-center mb-4">
+      Contáctanos
+    </h2>
 
     <form class="row g-3">
 
@@ -204,72 +299,13 @@
     </form>
 
   </section>
-  </section>
-      <!-- CARD 2 -->
-      <div class="col">
-        <div class="card h-100 shadow-sm">
 
-          <div class="card-body text-center">
-
-            <h5 class="card-title">Diseño</h5>
-
-            <p class="card-text">
-              Seguimos las últimas tendencias de moda urbana.
-            </p>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- CARD 3 -->
-      <div class="col">
-        <div class="card h-100 shadow-sm">
-
-          <div class="card-body text-center">
-
-            <h5 class="card-title">Precios</h5>
-
-            <p class="card-text">
-              Ofrecemos productos accesibles para todos.
-            </p>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- CARD 4 -->
-      <div class="col">
-        <div class="card h-100 shadow-sm">
-
-          <div class="card-body text-center">
-
-            <h5 class="card-title">Atención</h5>
-
-            <p class="card-text">
-              Brindamos atención personalizada a cada cliente.
-            </p>
-
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-  </section>
-      <!-- IMAGEN EXTRA -->
-      <div class="col-lg-2 d-none d-sm-block">
-
-        <img src="img/ropa.jpg" alt="Ropa" class="img-fluid rounded">
-
-      </div>
-
-    </div>
-
-  </section>
   <!-- TESTIMONIOS -->
   <section class="container py-5">
 
-    <h2 class="text-center mb-4">Testimonios</h2>
+    <h2 class="text-center mb-4">
+      Testimonios
+    </h2>
 
     <div id="carouselTestimonios" class="carousel slide" data-bs-ride="carousel">
 
@@ -289,6 +325,7 @@
 
         <!-- ITEM 1 -->
         <div class="carousel-item active">
+
           <div class="p-5 bg-dark text-white text-center rounded">
 
             <h4>María</h4>
@@ -298,10 +335,12 @@
             </p>
 
           </div>
+
         </div>
 
         <!-- ITEM 2 -->
         <div class="carousel-item">
+
           <div class="p-5 bg-dark text-white text-center rounded">
 
             <h4>Lucas</h4>
@@ -311,10 +350,12 @@
             </p>
 
           </div>
+
         </div>
 
         <!-- ITEM 3 -->
         <div class="carousel-item">
+
           <div class="p-5 bg-dark text-white text-center rounded">
 
             <h4>Sofía</h4>
@@ -324,6 +365,7 @@
             </p>
 
           </div>
+
         </div>
 
       </div>
@@ -345,148 +387,16 @@
 
   </section>
 
-  <!-- NOVEDADES -->
-  <section class="container py-5">
-
-    <h2 class="text-center mb-4">Novedades</h2>
-
-    <div class="row g-4">
-
-      <!-- NOVEDAD 1 -->
-      <div class="col-md-4">
-        <div class="card h-100 shadow novedades">
-
-          <div class="card-body text-center">
-
-            <h5 class="card-title">Nueva colección</h5>
-
-            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal1">
-              Ver más
-            </button>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- NOVEDAD 2 -->
-      <div class="col-md-4">
-        <div class="card h-100 shadow novedades">
-
-          <div class="card-body text-center">
-
-            <h5 class="card-title">Descuentos</h5>
-
-            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal2">
-              Ver más
-            </button>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- NOVEDAD 3 -->
-      <div class="col-md-4">
-        <div class="card h-100 shadow novedades">
-
-          <div class="card-body text-center">
-
-            <h5 class="card-title">Temporada invierno</h5>
-
-            <button class="btn btn-dark" data-bs-toggle="modal" data-bs-target="#modal3">
-              Ver más
-            </button>
-
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- MODAL 1 -->
-  <div class="modal fade" id="modal1" tabindex="-1">
-    <div class="modal-dialog">
-      <div class="modal-content">
-
-        <div class="modal-header">
-
-          <h5 class="modal-title">Nueva colección</h5>
-
-          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-
-        </div>
-
-        <div class="modal-body">
-
-          <p>
-            Descubrí las nuevas prendas disponibles esta temporada.
-          </p>
-
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL 2 -->
-  <div class="modal fade" id="modal2" tabindex="-1">
-    <div class="modal-dialog">
-      <div class="modal-content">
-
-        <div class="modal-header">
-
-          <h5 class="modal-title">Descuentos</h5>
-
-          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-
-        </div>
-
-        <div class="modal-body">
-
-          <p>
-            Aprovechá descuentos exclusivos en productos seleccionados.
-          </p>
-
-        </div>
-
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL 3 -->
-  <div class="modal fade" id="modal3" tabindex="-1">
-    <div class="modal-dialog">
-      <div class="modal-content">
-
-        <div class="modal-header">
-
-          <h5 class="modal-title">Temporada invierno</h5>
-
-          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
-
-        </div>
-
-        <div class="modal-body">
-
-          <p>
-            Mirá las novedades de invierno y las últimas tendencias.
-          </p>
-
-        </div>
-
-      </div>
-    </div>
-  </div>
-
   <!-- FOOTER -->
   <footer class="text-center bg-dark text-white p-3 mt-4">
 
-    <p>© 2026 Tienda de Ropa</p>
+    <p>
+      © 2026 Tienda de Ropa
+    </p>
 
   </footer>
 
-  <!-- Bootstrap JS -->
+  <!-- BOOTSTRAP JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
